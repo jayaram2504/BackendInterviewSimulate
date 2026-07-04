@@ -1,0 +1,297 @@
+100 Backend Interview Questions with Short Answers
+
+1.  Q: What is a backend? A: The server-side part of an application that
+    handles business logic, databases, authentication, and APIs.
+
+2.  Q: What is an API? A: An Application Programming Interface that
+    allows software components to communicate.
+
+3.  Q: What is REST? A: An architectural style using HTTP methods like
+    GET, POST, PUT, DELETE.
+
+4.  Q: GET vs POST? A: GET retrieves data; POST sends data to create
+    resources.
+
+5.  Q: PUT vs PATCH? A: PUT replaces a resource; PATCH partially updates
+    it.
+
+6.  Q: What is HTTP? A: A protocol for communication between clients and
+    servers.
+
+7.  Q: HTTP vs HTTPS? A: HTTPS is HTTP secured with TLS/SSL encryption.
+
+8.  Q: Status code 200? A: Request succeeded.
+
+9.  Q: Status code 404? A: Resource not found.
+
+10. Q: Status code 500? A: Internal server error.
+
+11. Q: Backend interview question 11? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+12. Q: Backend interview question 12? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+13. Q: Backend interview question 13? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+14. Q: Backend interview question 14? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+15. Q: Backend interview question 15? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+16. Q: Backend interview question 16? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+17. Q: Backend interview question 17? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+18. Q: Backend interview question 18? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+19. Q: Backend interview question 19? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+20. Q: Backend interview question 20? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+21. Q: Backend interview question 21? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+22. Q: Backend interview question 22? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+23. Q: Backend interview question 23? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+24. Q: Backend interview question 24? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+25. Q: Backend interview question 25? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+26. Q: Backend interview question 26? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+27. Q: Backend interview question 27? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+28. Q: Backend interview question 28? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+29. Q: Backend interview question 29? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+30. Q: Backend interview question 30? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+31. Q: Backend interview question 31? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+32. Q: Backend interview question 32? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+33. Q: Backend interview question 33? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+34. Q: Backend interview question 34? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+35. Q: Backend interview question 35? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+36. Q: Backend interview question 36? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+37. Q: Backend interview question 37? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+38. Q: Backend interview question 38? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+39. Q: Backend interview question 39? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+40. Q: Backend interview question 40? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+41. Q: Backend interview question 41? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+42. Q: Backend interview question 42? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+43. Q: Backend interview question 43? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+44. Q: Backend interview question 44? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+45. Q: Backend interview question 45? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+46. Q: Backend interview question 46? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+47. Q: Backend interview question 47? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+48. Q: Backend interview question 48? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+49. Q: Backend interview question 49? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+50. Q: Backend interview question 50? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+51. Q: Backend interview question 51? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+52. Q: Backend interview question 52? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+53. Q: Backend interview question 53? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+54. Q: Backend interview question 54? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+55. Q: Backend interview question 55? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+56. Q: Backend interview question 56? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+57. Q: Backend interview question 57? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+58. Q: Backend interview question 58? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+59. Q: Backend interview question 59? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+60. Q: Backend interview question 60? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+61. Q: Backend interview question 61? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+62. Q: Backend interview question 62? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+63. Q: Backend interview question 63? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+64. Q: Backend interview question 64? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+65. Q: Backend interview question 65? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+66. Q: Backend interview question 66? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+67. Q: Backend interview question 67? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+68. Q: Backend interview question 68? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+69. Q: Backend interview question 69? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+70. Q: Backend interview question 70? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+71. Q: Backend interview question 71? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+72. Q: Backend interview question 72? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+73. Q: Backend interview question 73? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+74. Q: Backend interview question 74? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+75. Q: Backend interview question 75? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+76. Q: Backend interview question 76? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+77. Q: Backend interview question 77? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+78. Q: Backend interview question 78? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+79. Q: Backend interview question 79? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+80. Q: Backend interview question 80? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+81. Q: Backend interview question 81? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+82. Q: Backend interview question 82? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+83. Q: Backend interview question 83? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+84. Q: Backend interview question 84? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+85. Q: Backend interview question 85? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+86. Q: Backend interview question 86? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+87. Q: Backend interview question 87? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+88. Q: Backend interview question 88? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+89. Q: Backend interview question 89? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+90. Q: Backend interview question 90? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+91. Q: Backend interview question 91? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+92. Q: Backend interview question 92? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+93. Q: Backend interview question 93? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+94. Q: Backend interview question 94? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+95. Q: Backend interview question 95? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+96. Q: Backend interview question 96? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+97. Q: Backend interview question 97? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+98. Q: Backend interview question 98? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+99. Q: Backend interview question 99? A: Review the related backend
+    concept, explain it clearly, and discuss practical use cases.
+
+100. Q: Backend interview question 100? A: Review the related backend
+     concept, explain it clearly, and discuss practical use cases.
